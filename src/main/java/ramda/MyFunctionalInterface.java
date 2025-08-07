@@ -1,0 +1,6 @@
+package ramda;
+
+@FunctionalInterface
+public interface MyFunctionalInterface {
+	String method(int x, String s);	
+}
